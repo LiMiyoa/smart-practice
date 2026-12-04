@@ -1,0 +1,25 @@
+# Java
+backend/target/
+*.class
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.yml
+application-local.yaml
+
+# System files
+.DS_Store
+Thumbs.db
